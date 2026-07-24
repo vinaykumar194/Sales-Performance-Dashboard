@@ -1,0 +1,1001 @@
+Order ID,Order Date,Customer,Product,Category,Place,Sales,Profit,Quantity
+1001,22-04-2025,Amit,Washing Machine,Home Appliances,Visakhapatnam,10089,1869,5
+1002,07-08-2025,Sneha,Notebook Pack,Stationery,Chennai,1565,303,9
+1003,20-03-2025,Rahul,Laptop,Electronics,Mumbai,63758,15283,3
+1004,12-02-2025,Vikram,Notebook Pack,Stationery,Chennai,381,88,9
+1005,09-03-2025,Sneha,Monitor,Electronics,Vijayawada,22863,2679,7
+1006,07-07-2025,Pooja,Bookshelf,Furniture,Visakhapatnam,32483,6760,4
+1007,08-06-2025,Anjali,Ceiling Fan,Home Appliances,Jaipur,16939,3485,6
+1008,16-03-2025,Vikram,Bookshelf,Furniture,Coimbatore,25982,2648,4
+1009,14-11-2025,Anjali,Laptop,Electronics,Kolkata,33813,5408,6
+1010,01-10-2025,Kiran,Refrigerator,Home Appliances,Chennai,21951,4200,10
+1011,16-10-2025,Kiran,Bookshelf,Furniture,Mumbai,39886,6972,2
+1012,11-12-2025,Kavya,Printer,Electronics,Hyderabad,60985,9396,2
+1013,27-05-2025,Anjali,Mixer Grinder,Home Appliances,Kochi,32190,5424,9
+1014,14-06-2025,Varun,Microwave,Home Appliances,Visakhapatnam,40440,9332,4
+1015,15-04-2025,Divya,Mixer Grinder,Home Appliances,Visakhapatnam,14604,1521,5
+1016,18-10-2025,Rahul,Sofa,Furniture,Vijayawada,34409,5783,6
+1017,29-05-2025,Manish,Laptop,Electronics,Coimbatore,7126,1338,1
+1018,23-09-2025,Sneha,Sofa,Furniture,Jaipur,22552,4707,4
+1019,22-11-2025,Vikram,Tablet,Electronics,Pune,58467,12238,5
+1020,16-05-2025,Neha,Microwave,Home Appliances,Chennai,45770,7510,2
+1021,15-11-2025,Vikram,Dining Table,Furniture,Kochi,25235,2575,1
+1022,18-03-2025,Rahul,Microwave,Home Appliances,Jaipur,44426,8567,6
+1023,29-04-2025,Asha,Mixer Grinder,Home Appliances,Delhi,8066,1266,10
+1024,14-01-2025,Kiran,Mouse,Electronics,Kolkata,62285,12192,9
+1025,14-05-2025,Rahul,Mixer Grinder,Home Appliances,Hyderabad,21926,2522,8
+1026,07-08-2025,Nikhil,Dining Table,Furniture,Delhi,21962,4539,6
+1027,10-07-2025,Nikhil,Notebook Pack,Stationery,Kolkata,808,127,6
+1028,16-09-2025,Asha,Mouse,Electronics,Mumbai,11367,1775,4
+1029,13-12-2025,Suresh,Bookshelf,Furniture,Jaipur,9244,2161,3
+1030,10-04-2025,Manish,Tablet,Electronics,Kochi,34908,7094,5
+1031,31-08-2025,Kiran,Printer,Electronics,Kolkata,2029,314,2
+1032,20-03-2025,Neha,Notebook Pack,Stationery,Jaipur,1288,212,3
+1033,20-10-2025,Varun,Tablet,Electronics,Jaipur,49920,5333,5
+1034,21-03-2025,Nikhil,Smartphone,Electronics,Pune,44546,10152,2
+1035,02-05-2025,Amit,Tablet,Electronics,Vijayawada,35524,6011,7
+1036,05-06-2025,Asha,Dining Table,Furniture,Kolkata,30491,4478,2
+1037,16-02-2025,Amit,Refrigerator,Home Appliances,Chennai,18477,3749,10
+1038,13-07-2025,Suresh,Sofa,Furniture,Kolkata,12199,2925,8
+1039,03-03-2025,Amit,Microwave,Home Appliances,Chennai,4022,668,8
+1040,25-08-2025,Suresh,Smartphone,Electronics,Bengaluru,34672,3576,5
+1041,18-04-2025,Vikram,Study Table,Furniture,Visakhapatnam,21286,2272,4
+1042,28-12-2025,Sneha,Ceiling Fan,Home Appliances,Vijayawada,7294,1494,9
+1043,01-10-2025,Pooja,Laptop,Electronics,Hyderabad,55387,12522,1
+1044,02-10-2025,Rohit,Ceiling Fan,Home Appliances,Visakhapatnam,12852,3084,2
+1045,01-12-2025,Nikhil,Mouse,Electronics,Chennai,47048,5138,9
+1046,09-10-2025,Pooja,Notebook Pack,Stationery,Delhi,415,68,6
+1047,18-11-2025,Arjun,Mouse,Electronics,Hyderabad,63578,13262,8
+1048,31-10-2025,Rahul,Refrigerator,Home Appliances,Hyderabad,43345,8534,3
+1049,09-01-2025,Pooja,Smartphone,Electronics,Delhi,4755,597,8
+1050,16-11-2025,Amit,Study Table,Furniture,Visakhapatnam,44247,10977,8
+1051,06-07-2025,Deepak,Microwave,Home Appliances,Bengaluru,34407,4439,10
+1052,28-10-2025,Varun,Study Table,Furniture,Chennai,33990,6751,9
+1053,21-08-2025,Kavya,Washing Machine,Home Appliances,Vijayawada,16120,3391,7
+1054,23-02-2025,Amit,Office Chair,Furniture,Jaipur,41669,6401,9
+1055,08-11-2025,Arjun,Dining Table,Furniture,Chennai,11066,1715,4
+1056,19-01-2025,Rahul,Keyboard,Electronics,Mumbai,45309,5450,5
+1057,18-08-2025,Vikram,Printer,Electronics,Hyderabad,27896,3047,5
+1058,01-06-2025,Priya,Office Chair,Furniture,Bengaluru,35642,6000,9
+1059,14-12-2025,Neha,Printer,Electronics,Kolkata,6160,1119,6
+1060,21-02-2025,Priya,Refrigerator,Home Appliances,Kochi,24572,3274,4
+1061,14-02-2025,Divya,Washing Machine,Home Appliances,Pune,37330,3832,1
+1062,04-12-2025,Asha,Mixer Grinder,Home Appliances,Pune,41261,5711,9
+1063,14-04-2025,Divya,Refrigerator,Home Appliances,Kochi,9907,2204,8
+1064,18-05-2025,Anjali,Tablet,Electronics,Pune,4617,719,8
+1065,02-08-2025,Rahul,Smartphone,Electronics,Hyderabad,33293,4466,10
+1066,28-03-2025,Meena,Mixer Grinder,Home Appliances,Jaipur,19296,3436,4
+1067,30-07-2025,Manish,Bookshelf,Furniture,Delhi,43799,7612,2
+1068,22-07-2025,Arjun,Monitor,Electronics,Hyderabad,54623,12342,4
+1069,16-04-2025,Divya,Office Chair,Furniture,Pune,38846,4013,8
+1070,24-11-2025,Meena,Printer,Electronics,Delhi,52130,9858,1
+1071,12-11-2025,Amit,Ceiling Fan,Home Appliances,Bengaluru,21165,3938,5
+1072,16-11-2025,Meena,Monitor,Electronics,Kolkata,64834,9811,5
+1073,26-10-2025,Pooja,Microwave,Home Appliances,Bengaluru,48933,7870,1
+1074,22-04-2025,Suresh,Mouse,Electronics,Visakhapatnam,28620,4161,1
+1075,10-02-2025,Rahul,Ceiling Fan,Home Appliances,Vijayawada,46694,7094,3
+1076,30-09-2025,Priya,Monitor,Electronics,Chennai,13059,2814,3
+1077,18-01-2025,Sneha,Washing Machine,Home Appliances,Vijayawada,35113,4189,6
+1078,03-09-2025,Anjali,Notebook Pack,Stationery,Jaipur,2497,456,10
+1079,01-06-2025,Varun,Mixer Grinder,Home Appliances,Jaipur,25625,2715,7
+1080,04-11-2025,Sneha,Office Chair,Furniture,Chennai,33647,4679,6
+1081,03-08-2025,Kiran,Microwave,Home Appliances,Pune,40903,9225,6
+1082,02-10-2025,Anjali,Mixer Grinder,Home Appliances,Hyderabad,22769,5542,8
+1083,16-10-2025,Varun,Microwave,Home Appliances,Kochi,38803,4629,7
+1084,04-07-2025,Suresh,Sofa,Furniture,Mumbai,19795,3943,1
+1085,30-06-2025,Neha,Tablet,Electronics,Pune,17748,2013,10
+1086,01-07-2025,Pooja,Microwave,Home Appliances,Visakhapatnam,24720,3301,1
+1087,27-01-2025,Pooja,Printer,Electronics,Bengaluru,9722,2147,9
+1088,02-01-2025,Pooja,Sofa,Furniture,Jaipur,32687,6016,1
+1089,02-05-2025,Priya,Dining Table,Furniture,Vijayawada,5024,1170,8
+1090,21-09-2025,Nikhil,Sofa,Furniture,Jaipur,6116,1431,10
+1091,27-12-2025,Rohit,Monitor,Electronics,Visakhapatnam,61140,13910,2
+1092,12-07-2025,Arjun,Study Table,Furniture,Visakhapatnam,41960,8057,10
+1093,09-04-2025,Manish,Laptop,Electronics,Coimbatore,1265,264,7
+1094,09-06-2025,Divya,Washing Machine,Home Appliances,Vijayawada,43726,8502,3
+1095,18-05-2025,Rahul,Study Table,Furniture,Bengaluru,36277,7472,4
+1096,04-06-2025,Amit,Dining Table,Furniture,Pune,42115,5931,8
+1097,05-02-2025,Sneha,Sofa,Furniture,Kolkata,8160,1565,6
+1098,19-03-2025,Neha,Sofa,Furniture,Jaipur,20108,4720,6
+1099,15-08-2025,Neha,Mouse,Electronics,Mumbai,29704,3386,7
+1100,25-03-2025,Kavya,Notebook Pack,Stationery,Chennai,213,35,4
+1101,09-12-2025,Meena,Dining Table,Furniture,Vijayawada,28396,4578,5
+1102,20-04-2025,Amit,Mixer Grinder,Home Appliances,Delhi,12048,1244,4
+1103,07-10-2025,Manish,Dining Table,Furniture,Delhi,25609,2953,9
+1104,20-06-2025,Arjun,Study Table,Furniture,Chennai,36966,4881,5
+1105,04-04-2025,Neha,Bookshelf,Furniture,Hyderabad,10875,2714,2
+1106,05-04-2025,Divya,Keyboard,Electronics,Delhi,38030,6651,2
+1107,21-01-2025,Nikhil,Office Chair,Furniture,Hyderabad,44791,8458,4
+1108,17-01-2025,Meena,Smartphone,Electronics,Coimbatore,47488,6064,4
+1109,19-04-2025,Suresh,Notebook Pack,Stationery,Mumbai,2180,430,9
+1110,05-04-2025,Suresh,Washing Machine,Home Appliances,Kochi,5656,884,10
+1111,07-09-2025,Priya,Dining Table,Furniture,Pune,19109,2774,8
+1112,22-07-2025,Asha,Refrigerator,Home Appliances,Hyderabad,12954,1466,10
+1113,06-11-2025,Amit,Sofa,Furniture,Kolkata,38099,6917,9
+1114,09-05-2025,Rohit,Keyboard,Electronics,Mumbai,3764,664,7
+1115,27-04-2025,Neha,Office Chair,Furniture,Coimbatore,20578,2417,5
+1116,23-03-2025,Anjali,Monitor,Electronics,Mumbai,5757,660,10
+1117,27-05-2025,Meena,Refrigerator,Home Appliances,Chennai,33932,8264,9
+1118,26-05-2025,Rahul,Smartphone,Electronics,Chennai,18799,4468,3
+1119,27-08-2025,Rohit,Monitor,Electronics,Mumbai,5759,690,6
+1120,02-02-2025,Priya,Ceiling Fan,Home Appliances,Bengaluru,8552,1118,8
+1121,08-08-2025,Neha,Monitor,Electronics,Coimbatore,35328,8365,9
+1122,04-05-2025,Asha,Mouse,Electronics,Coimbatore,33308,4537,5
+1123,24-02-2025,Sneha,Mixer Grinder,Home Appliances,Visakhapatnam,22138,2566,3
+1124,01-07-2025,Amit,Tablet,Electronics,Delhi,44390,7801,6
+1125,28-03-2025,Deepak,Sofa,Furniture,Chennai,27173,5798,3
+1126,20-01-2025,Kiran,Smartphone,Electronics,Pune,10819,2060,1
+1127,26-05-2025,Meena,Laptop,Electronics,Kochi,2547,282,4
+1128,18-07-2025,Rahul,Study Table,Furniture,Visakhapatnam,15682,2117,6
+1129,14-02-2025,Manish,Office Chair,Furniture,Visakhapatnam,32461,7538,5
+1130,15-06-2025,Rohit,Sofa,Furniture,Jaipur,6555,956,8
+1131,07-07-2025,Suresh,Mouse,Electronics,Coimbatore,28204,5929,3
+1132,13-09-2025,Rohit,Washing Machine,Home Appliances,Delhi,32057,3736,9
+1133,11-10-2025,Divya,Monitor,Electronics,Vijayawada,45327,8600,5
+1134,29-06-2025,Rohit,Dining Table,Furniture,Kolkata,24161,2514,1
+1135,28-01-2025,Rohit,Keyboard,Electronics,Delhi,3211,689,4
+1136,16-04-2025,Divya,Dining Table,Furniture,Pune,27379,6586,5
+1137,23-08-2025,Manish,Washing Machine,Home Appliances,Jaipur,11413,1979,8
+1138,11-02-2025,Kiran,Dining Table,Furniture,Jaipur,34455,7628,2
+1139,17-10-2025,Nikhil,Mixer Grinder,Home Appliances,Delhi,25979,5950,1
+1140,10-08-2025,Arjun,Office Chair,Furniture,Kochi,29211,6129,6
+1141,30-09-2025,Divya,Notebook Pack,Stationery,Delhi,2629,438,4
+1142,25-04-2025,Divya,Mouse,Electronics,Visakhapatnam,12514,1391,1
+1143,28-10-2025,Suresh,Keyboard,Electronics,Bengaluru,57378,7239,6
+1144,28-10-2025,Neha,Ceiling Fan,Home Appliances,Visakhapatnam,48528,11252,4
+1145,29-08-2025,Pooja,Office Chair,Furniture,Jaipur,28153,5864,8
+1146,28-05-2025,Varun,Microwave,Home Appliances,Kochi,5826,740,1
+1147,03-09-2025,Sneha,Office Chair,Furniture,Delhi,29047,4159,4
+1148,18-05-2025,Amit,Keyboard,Electronics,Bengaluru,52252,6379,1
+1149,08-05-2025,Kiran,Mouse,Electronics,Mumbai,10015,1348,7
+1150,18-07-2025,Priya,Bookshelf,Furniture,Vijayawada,13242,2383,7
+1151,25-05-2025,Arjun,Dining Table,Furniture,Chennai,22164,3840,10
+1152,08-01-2025,Sneha,Laptop,Electronics,Jaipur,12098,1783,10
+1153,16-07-2025,Kavya,Tablet,Electronics,Bengaluru,42958,8047,5
+1154,26-03-2025,Rohit,Mixer Grinder,Home Appliances,Chennai,47979,7127,9
+1155,20-10-2025,Rahul,Dining Table,Furniture,Kolkata,15304,3475,1
+1156,20-09-2025,Rohit,Laptop,Electronics,Kochi,58438,8362,2
+1157,22-10-2025,Divya,Bookshelf,Furniture,Coimbatore,12370,2235,8
+1158,17-10-2025,Varun,Dining Table,Furniture,Mumbai,12261,2506,9
+1159,23-04-2025,Anjali,Microwave,Home Appliances,Pune,24357,4485,2
+1160,28-07-2025,Nikhil,Mixer Grinder,Home Appliances,Pune,3271,357,10
+1161,01-12-2025,Priya,Office Chair,Furniture,Vijayawada,13991,3054,7
+1162,06-07-2025,Anjali,Bookshelf,Furniture,Coimbatore,29717,3971,6
+1163,18-07-2025,Meena,Mouse,Electronics,Kolkata,43663,10036,3
+1164,09-08-2025,Amit,Notebook Pack,Stationery,Chennai,232,33,10
+1165,30-01-2025,Rahul,Dining Table,Furniture,Jaipur,37977,5508,7
+1166,24-02-2025,Amit,Study Table,Furniture,Jaipur,39315,4237,6
+1167,30-04-2025,Varun,Office Chair,Furniture,Coimbatore,6684,1051,3
+1168,09-02-2025,Varun,Washing Machine,Home Appliances,Coimbatore,33014,8059,9
+1169,18-09-2025,Deepak,Study Table,Furniture,Jaipur,11960,2857,2
+1170,20-02-2025,Anjali,Keyboard,Electronics,Visakhapatnam,9117,1086,5
+1171,31-08-2025,Anjali,Monitor,Electronics,Kochi,19564,2252,3
+1172,05-09-2025,Arjun,Refrigerator,Home Appliances,Hyderabad,43960,7201,7
+1173,10-06-2025,Deepak,Sofa,Furniture,Mumbai,7576,1747,4
+1174,16-12-2025,Kavya,Office Chair,Furniture,Coimbatore,9115,1129,8
+1175,01-02-2025,Nikhil,Mouse,Electronics,Pune,25220,5525,8
+1176,09-06-2025,Varun,Laptop,Electronics,Visakhapatnam,16124,2550,5
+1177,06-11-2025,Suresh,Sofa,Furniture,Pune,34382,4575,6
+1178,11-03-2025,Neha,Laptop,Electronics,Bengaluru,18604,2303,1
+1179,12-10-2025,Kavya,Office Chair,Furniture,Kolkata,17111,3778,10
+1180,27-11-2025,Sneha,Washing Machine,Home Appliances,Mumbai,49559,8338,8
+1181,08-07-2025,Suresh,Printer,Electronics,Coimbatore,33728,5219,3
+1182,17-02-2025,Manish,Notebook Pack,Stationery,Hyderabad,227,50,4
+1183,22-08-2025,Suresh,Study Table,Furniture,Chennai,19147,2116,3
+1184,06-02-2025,Suresh,Keyboard,Electronics,Mumbai,24802,5587,9
+1185,13-11-2025,Kiran,Keyboard,Electronics,Hyderabad,36229,4737,7
+1186,13-03-2025,Nikhil,Bookshelf,Furniture,Bengaluru,34390,7066,1
+1187,30-04-2025,Amit,Smartphone,Electronics,Hyderabad,56652,5984,9
+1188,19-01-2025,Rahul,Dining Table,Furniture,Kolkata,20545,3952,8
+1189,05-11-2025,Kavya,Microwave,Home Appliances,Coimbatore,13410,2103,1
+1190,14-07-2025,Nikhil,Bookshelf,Furniture,Kolkata,42667,7290,5
+1191,27-09-2025,Anjali,Dining Table,Furniture,Kolkata,43489,7955,9
+1192,19-09-2025,Varun,Ceiling Fan,Home Appliances,Jaipur,3361,716,5
+1193,20-09-2025,Divya,Sofa,Furniture,Visakhapatnam,28572,3749,3
+1194,14-10-2025,Neha,Study Table,Furniture,Coimbatore,28692,6456,3
+1195,16-04-2025,Rahul,Study Table,Furniture,Delhi,26302,3891,10
+1196,14-09-2025,Anjali,Bookshelf,Furniture,Kolkata,41386,8764,6
+1197,22-04-2025,Priya,Monitor,Electronics,Mumbai,53343,12592,9
+1198,02-10-2025,Kiran,Monitor,Electronics,Visakhapatnam,38780,5178,5
+1199,21-11-2025,Manish,Washing Machine,Home Appliances,Kolkata,10249,2061,4
+1200,15-02-2025,Asha,Tablet,Electronics,Coimbatore,44746,6667,5
+1201,04-11-2025,Anjali,Washing Machine,Home Appliances,Chennai,45575,5457,6
+1202,06-07-2025,Priya,Microwave,Home Appliances,Chennai,47079,9988,9
+1203,05-07-2025,Kiran,Washing Machine,Home Appliances,Hyderabad,5303,752,10
+1204,15-06-2025,Meena,Monitor,Electronics,Jaipur,28733,5296,2
+1205,16-08-2025,Rahul,Keyboard,Electronics,Vijayawada,26893,4657,8
+1206,17-07-2025,Anjali,Monitor,Electronics,Mumbai,10990,1131,5
+1207,05-02-2025,Neha,Office Chair,Furniture,Coimbatore,22927,2681,2
+1208,28-01-2025,Divya,Dining Table,Furniture,Kolkata,37457,7978,8
+1209,13-02-2025,Arjun,Washing Machine,Home Appliances,Visakhapatnam,41998,7904,9
+1210,01-10-2025,Varun,Tablet,Electronics,Jaipur,38799,4790,8
+1211,19-06-2025,Priya,Sofa,Furniture,Visakhapatnam,21058,2477,3
+1212,07-08-2025,Rahul,Sofa,Furniture,Bengaluru,32048,7139,6
+1213,02-09-2025,Amit,Printer,Electronics,Delhi,12084,2565,7
+1214,10-12-2025,Sneha,Smartphone,Electronics,Chennai,24942,2722,1
+1215,02-02-2025,Varun,Sofa,Furniture,Coimbatore,9280,959,3
+1216,14-11-2025,Neha,Refrigerator,Home Appliances,Coimbatore,49633,6366,8
+1217,07-01-2025,Meena,Refrigerator,Home Appliances,Pune,35110,7285,6
+1218,01-04-2025,Rahul,Ceiling Fan,Home Appliances,Kochi,45375,7386,1
+1219,03-11-2025,Priya,Office Chair,Furniture,Bengaluru,35275,4619,10
+1220,05-05-2025,Pooja,Washing Machine,Home Appliances,Coimbatore,14055,2142,4
+1221,22-07-2025,Suresh,Study Table,Furniture,Mumbai,16693,1686,2
+1222,20-02-2025,Pooja,Study Table,Furniture,Hyderabad,29233,6904,8
+1223,30-06-2025,Arjun,Notebook Pack,Stationery,Hyderabad,1410,340,9
+1224,01-07-2025,Pooja,Study Table,Furniture,Jaipur,5642,1392,2
+1225,30-11-2025,Nikhil,Mixer Grinder,Home Appliances,Mumbai,40138,6246,10
+1226,11-09-2025,Rahul,Keyboard,Electronics,Kolkata,60435,8534,3
+1227,08-01-2025,Nikhil,Bookshelf,Furniture,Mumbai,8397,1615,9
+1228,03-06-2025,Kiran,Mouse,Electronics,Visakhapatnam,4445,589,6
+1229,05-02-2025,Kiran,Dining Table,Furniture,Pune,21839,5381,8
+1230,12-08-2025,Anjali,Ceiling Fan,Home Appliances,Jaipur,45439,11146,5
+1231,28-01-2025,Manish,Bookshelf,Furniture,Hyderabad,28309,4841,5
+1232,15-09-2025,Suresh,Microwave,Home Appliances,Vijayawada,44632,8026,2
+1233,27-02-2025,Sneha,Mixer Grinder,Home Appliances,Delhi,6477,1190,1
+1234,24-05-2025,Anjali,Sofa,Furniture,Delhi,24303,4163,7
+1235,01-12-2025,Priya,Tablet,Electronics,Vijayawada,19705,4633,1
+1236,09-02-2025,Varun,Tablet,Electronics,Bengaluru,19861,2604,10
+1237,12-11-2025,Kavya,Notebook Pack,Stationery,Mumbai,2162,243,7
+1238,02-05-2025,Nikhil,Microwave,Home Appliances,Kolkata,45602,11093,9
+1239,15-04-2025,Neha,Laptop,Electronics,Mumbai,24828,4588,7
+1240,16-10-2025,Sneha,Printer,Electronics,Mumbai,57053,13402,9
+1241,17-01-2025,Manish,Office Chair,Furniture,Pune,19265,4342,1
+1242,21-08-2025,Arjun,Bookshelf,Furniture,Chennai,9373,1782,10
+1243,25-01-2025,Suresh,Mouse,Electronics,Kolkata,21408,3051,4
+1244,16-05-2025,Manish,Keyboard,Electronics,Chennai,54114,13133,10
+1245,19-09-2025,Asha,Office Chair,Furniture,Kolkata,27711,4758,6
+1246,28-07-2025,Neha,Notebook Pack,Stationery,Vijayawada,1619,350,6
+1247,02-04-2025,Deepak,Washing Machine,Home Appliances,Chennai,45272,9366,8
+1248,02-05-2025,Pooja,Tablet,Electronics,Pune,43464,9588,5
+1249,04-04-2025,Anjali,Dining Table,Furniture,Kochi,19011,4454,9
+1250,19-04-2025,Manish,Refrigerator,Home Appliances,Jaipur,25039,5578,4
+1251,07-08-2025,Amit,Refrigerator,Home Appliances,Delhi,12442,1377,2
+1252,11-03-2025,Rohit,Study Table,Furniture,Pune,36739,4878,2
+1253,07-12-2025,Suresh,Sofa,Furniture,Delhi,31933,7469,2
+1254,15-10-2025,Neha,Dining Table,Furniture,Bengaluru,28997,7052,9
+1255,07-11-2025,Deepak,Keyboard,Electronics,Kolkata,24663,4080,9
+1256,04-07-2025,Suresh,Office Chair,Furniture,Coimbatore,42018,6964,3
+1257,06-10-2025,Divya,Printer,Electronics,Coimbatore,19093,2192,8
+1258,10-02-2025,Manish,Office Chair,Furniture,Delhi,29338,3587,9
+1259,07-01-2025,Rahul,Refrigerator,Home Appliances,Delhi,37791,4699,1
+1260,15-05-2025,Varun,Keyboard,Electronics,Mumbai,42676,5641,2
+1261,10-08-2025,Priya,Sofa,Furniture,Jaipur,29602,5016,1
+1262,24-06-2025,Varun,Bookshelf,Furniture,Mumbai,5994,642,2
+1263,09-12-2025,Nikhil,Study Table,Furniture,Bengaluru,17642,2579,10
+1264,21-12-2025,Anjali,Mouse,Electronics,Delhi,37003,8390,6
+1265,20-07-2025,Deepak,Sofa,Furniture,Kolkata,20581,2933,4
+1266,09-01-2025,Neha,Mouse,Electronics,Jaipur,28937,3803,4
+1267,30-05-2025,Sneha,Study Table,Furniture,Visakhapatnam,36768,7532,2
+1268,23-02-2025,Amit,Dining Table,Furniture,Hyderabad,12155,1731,10
+1269,15-08-2025,Rohit,Mouse,Electronics,Mumbai,22345,3002,10
+1270,26-02-2025,Rahul,Study Table,Furniture,Bengaluru,36602,7758,3
+1271,25-04-2025,Deepak,Office Chair,Furniture,Hyderabad,16802,4003,7
+1272,21-06-2025,Rohit,Notebook Pack,Stationery,Delhi,1671,241,10
+1273,02-02-2025,Arjun,Printer,Electronics,Hyderabad,1664,256,8
+1274,22-06-2025,Meena,Microwave,Home Appliances,Chennai,12666,1675,10
+1275,28-01-2025,Kiran,Microwave,Home Appliances,Bengaluru,44438,5365,7
+1276,25-09-2025,Kiran,Study Table,Furniture,Pune,27887,5730,10
+1277,06-03-2025,Nikhil,Dining Table,Furniture,Delhi,43638,6487,6
+1278,15-03-2025,Asha,Ceiling Fan,Home Appliances,Visakhapatnam,40758,9879,3
+1279,28-11-2025,Rahul,Refrigerator,Home Appliances,Delhi,33859,6541,7
+1280,10-09-2025,Arjun,Ceiling Fan,Home Appliances,Coimbatore,24996,3060,8
+1281,01-06-2025,Kiran,Notebook Pack,Stationery,Chennai,2759,409,8
+1282,19-03-2025,Manish,Keyboard,Electronics,Coimbatore,32203,5992,6
+1283,25-02-2025,Sneha,Notebook Pack,Stationery,Jaipur,1254,212,6
+1284,10-05-2025,Manish,Ceiling Fan,Home Appliances,Mumbai,25006,5661,3
+1285,12-09-2025,Pooja,Sofa,Furniture,Jaipur,16835,3760,1
+1286,03-11-2025,Neha,Tablet,Electronics,Visakhapatnam,27077,5542,10
+1287,18-04-2025,Divya,Washing Machine,Home Appliances,Kolkata,38215,7214,9
+1288,12-09-2025,Kiran,Smartphone,Electronics,Chennai,44348,6016,7
+1289,04-02-2025,Anjali,Washing Machine,Home Appliances,Hyderabad,29435,4580,10
+1290,10-11-2025,Rahul,Office Chair,Furniture,Hyderabad,8387,1409,1
+1291,22-06-2025,Priya,Washing Machine,Home Appliances,Kochi,20962,3912,10
+1292,01-06-2025,Kiran,Washing Machine,Home Appliances,Pune,8962,1910,3
+1293,31-01-2025,Asha,Washing Machine,Home Appliances,Coimbatore,15444,2168,1
+1294,12-01-2025,Anjali,Smartphone,Electronics,Chennai,57158,11235,10
+1295,22-06-2025,Sneha,Refrigerator,Home Appliances,Chennai,38259,4320,6
+1296,19-08-2025,Asha,Sofa,Furniture,Delhi,41896,5572,8
+1297,16-05-2025,Rahul,Washing Machine,Home Appliances,Vijayawada,7502,1574,6
+1298,18-11-2025,Anjali,Laptop,Electronics,Vijayawada,11143,1695,7
+1299,30-03-2025,Pooja,Keyboard,Electronics,Kolkata,46611,4994,10
+1300,15-12-2025,Varun,Study Table,Furniture,Bengaluru,28273,3204,5
+1301,31-05-2025,Deepak,Monitor,Electronics,Bengaluru,56248,8667,8
+1302,03-02-2025,Amit,Study Table,Furniture,Bengaluru,36420,4047,2
+1303,06-03-2025,Priya,Microwave,Home Appliances,Vijayawada,3907,738,2
+1304,09-09-2025,Rahul,Bookshelf,Furniture,Jaipur,36388,5494,10
+1305,01-11-2025,Pooja,Notebook Pack,Stationery,Coimbatore,1999,482,8
+1306,17-07-2025,Sneha,Office Chair,Furniture,Chennai,11629,1813,4
+1307,07-12-2025,Amit,Office Chair,Furniture,Visakhapatnam,40457,9802,3
+1308,05-06-2025,Rohit,Study Table,Furniture,Mumbai,16594,4063,9
+1309,21-03-2025,Anjali,Refrigerator,Home Appliances,Mumbai,42231,4999,8
+1310,08-02-2025,Arjun,Mouse,Electronics,Coimbatore,9959,2108,5
+1311,12-03-2025,Deepak,Laptop,Electronics,Bengaluru,52703,12896,3
+1312,27-01-2025,Manish,Keyboard,Electronics,Visakhapatnam,20745,5171,8
+1313,11-10-2025,Deepak,Dining Table,Furniture,Chennai,32771,5632,6
+1314,25-11-2025,Suresh,Bookshelf,Furniture,Jaipur,22433,4071,1
+1315,01-04-2025,Rohit,Refrigerator,Home Appliances,Delhi,21517,4608,8
+1316,23-03-2025,Amit,Notebook Pack,Stationery,Coimbatore,2670,343,5
+1317,07-08-2025,Manish,Study Table,Furniture,Mumbai,32991,4081,9
+1318,23-01-2025,Pooja,Monitor,Electronics,Coimbatore,32406,6423,5
+1319,12-09-2025,Priya,Dining Table,Furniture,Hyderabad,28097,4072,1
+1320,10-05-2025,Asha,Mouse,Electronics,Vijayawada,54672,8458,9
+1321,09-10-2025,Arjun,Smartphone,Electronics,Coimbatore,47148,6880,10
+1322,26-09-2025,Neha,Study Table,Furniture,Hyderabad,36224,7214,3
+1323,14-06-2025,Deepak,Washing Machine,Home Appliances,Delhi,16099,2256,9
+1324,23-10-2025,Kavya,Monitor,Electronics,Pune,32099,6899,3
+1325,09-09-2025,Deepak,Mouse,Electronics,Delhi,27238,6772,10
+1326,14-09-2025,Meena,Ceiling Fan,Home Appliances,Jaipur,19139,2879,3
+1327,23-05-2025,Kiran,Bookshelf,Furniture,Delhi,15448,1867,5
+1328,20-11-2025,Arjun,Bookshelf,Furniture,Hyderabad,14556,1640,4
+1329,26-04-2025,Manish,Mixer Grinder,Home Appliances,Delhi,49170,11260,2
+1330,21-07-2025,Rohit,Keyboard,Electronics,Pune,38343,5561,2
+1331,20-11-2025,Pooja,Tablet,Electronics,Vijayawada,36380,5226,7
+1332,26-01-2025,Kiran,Office Chair,Furniture,Visakhapatnam,41226,4809,4
+1333,29-04-2025,Nikhil,Printer,Electronics,Visakhapatnam,22196,5138,10
+1334,23-11-2025,Deepak,Keyboard,Electronics,Hyderabad,3703,521,1
+1335,02-11-2025,Rahul,Bookshelf,Furniture,Mumbai,22467,3953,10
+1336,07-09-2025,Rahul,Printer,Electronics,Mumbai,47418,6923,3
+1337,18-06-2025,Deepak,Smartphone,Electronics,Vijayawada,1952,422,5
+1338,10-03-2025,Nikhil,Monitor,Electronics,Mumbai,30965,4536,1
+1339,24-11-2025,Meena,Mouse,Electronics,Vijayawada,13229,3199,7
+1340,07-07-2025,Priya,Notebook Pack,Stationery,Coimbatore,1657,322,5
+1341,03-03-2025,Kiran,Mouse,Electronics,Bengaluru,57653,9490,5
+1342,26-10-2025,Varun,Mouse,Electronics,Vijayawada,61823,11846,7
+1343,22-02-2025,Neha,Bookshelf,Furniture,Hyderabad,34289,8182,10
+1344,05-04-2025,Kavya,Study Table,Furniture,Hyderabad,23587,4003,4
+1345,30-01-2025,Priya,Bookshelf,Furniture,Kolkata,12468,2318,3
+1346,19-08-2025,Priya,Bookshelf,Furniture,Kochi,22113,2566,1
+1347,07-11-2025,Sneha,Washing Machine,Home Appliances,Mumbai,33979,4959,4
+1348,21-03-2025,Varun,Monitor,Electronics,Delhi,46376,6067,3
+1349,17-08-2025,Meena,Mouse,Electronics,Kochi,18571,2302,1
+1350,17-04-2025,Priya,Tablet,Electronics,Hyderabad,23988,4145,6
+1351,21-02-2025,Suresh,Office Chair,Furniture,Hyderabad,28598,6117,10
+1352,22-10-2025,Kiran,Keyboard,Electronics,Coimbatore,57147,8452,10
+1353,22-11-2025,Priya,Bookshelf,Furniture,Visakhapatnam,21378,2753,7
+1354,13-07-2025,Asha,Microwave,Home Appliances,Visakhapatnam,18625,4565,7
+1355,10-08-2025,Nikhil,Keyboard,Electronics,Kochi,39990,5365,1
+1356,10-12-2025,Varun,Sofa,Furniture,Kochi,18139,1913,5
+1357,07-09-2025,Amit,Printer,Electronics,Delhi,36016,7506,8
+1358,09-01-2025,Sneha,Study Table,Furniture,Bengaluru,9864,1213,4
+1359,22-11-2025,Meena,Tablet,Electronics,Chennai,46163,4790,5
+1360,22-09-2025,Rohit,Tablet,Electronics,Kolkata,54245,11384,9
+1361,25-06-2025,Suresh,Washing Machine,Home Appliances,Bengaluru,29668,3689,3
+1362,14-05-2025,Neha,Mouse,Electronics,Kolkata,12852,2858,10
+1363,16-03-2025,Kiran,Keyboard,Electronics,Jaipur,37622,5350,2
+1364,30-06-2025,Asha,Bookshelf,Furniture,Mumbai,11794,2729,2
+1365,03-01-2025,Manish,Mixer Grinder,Home Appliances,Mumbai,42492,7214,2
+1366,03-12-2025,Kavya,Dining Table,Furniture,Delhi,11879,1204,9
+1367,11-09-2025,Kiran,Laptop,Electronics,Delhi,3451,843,10
+1368,03-11-2025,Asha,Washing Machine,Home Appliances,Vijayawada,44048,10114,8
+1369,07-02-2025,Deepak,Microwave,Home Appliances,Jaipur,48746,5210,10
+1370,05-01-2025,Meena,Refrigerator,Home Appliances,Visakhapatnam,47401,10496,2
+1371,02-02-2025,Nikhil,Office Chair,Furniture,Kochi,36972,6400,5
+1372,05-12-2025,Kiran,Printer,Electronics,Coimbatore,25857,5075,7
+1373,26-11-2025,Anjali,Microwave,Home Appliances,Kochi,18378,4447,4
+1374,20-02-2025,Deepak,Study Table,Furniture,Mumbai,22422,2943,7
+1375,02-01-2025,Kiran,Sofa,Furniture,Coimbatore,12510,1752,4
+1376,06-11-2025,Sneha,Smartphone,Electronics,Jaipur,37099,4640,1
+1377,23-05-2025,Rohit,Laptop,Electronics,Chennai,60036,10532,2
+1378,29-07-2025,Varun,Microwave,Home Appliances,Kolkata,29803,6193,6
+1379,19-05-2025,Sneha,Tablet,Electronics,Kochi,53160,11568,5
+1380,18-02-2025,Meena,Mouse,Electronics,Coimbatore,26547,5575,9
+1381,23-09-2025,Kavya,Bookshelf,Furniture,Visakhapatnam,37434,7777,5
+1382,02-01-2025,Kavya,Washing Machine,Home Appliances,Pune,4432,1078,8
+1383,20-02-2025,Kavya,Laptop,Electronics,Jaipur,7565,1326,7
+1384,20-11-2025,Deepak,Printer,Electronics,Vijayawada,59227,12726,1
+1385,22-05-2025,Vikram,Ceiling Fan,Home Appliances,Bengaluru,19769,3924,5
+1386,07-11-2025,Anjali,Washing Machine,Home Appliances,Coimbatore,16601,4117,6
+1387,27-10-2025,Deepak,Mouse,Electronics,Hyderabad,38004,3910,7
+1388,21-04-2025,Arjun,Sofa,Furniture,Vijayawada,23031,4684,9
+1389,19-09-2025,Pooja,Tablet,Electronics,Pune,19293,2738,4
+1390,24-04-2025,Deepak,Printer,Electronics,Jaipur,64812,13775,10
+1391,04-02-2025,Suresh,Washing Machine,Home Appliances,Vijayawada,11292,1967,1
+1392,03-06-2025,Suresh,Mouse,Electronics,Delhi,16356,3750,1
+1393,18-05-2025,Priya,Smartphone,Electronics,Mumbai,49762,9236,1
+1394,09-04-2025,Divya,Mixer Grinder,Home Appliances,Hyderabad,25663,2782,2
+1395,26-02-2025,Meena,Microwave,Home Appliances,Mumbai,17254,4213,7
+1396,12-05-2025,Amit,Refrigerator,Home Appliances,Jaipur,9621,975,10
+1397,01-01-2025,Rahul,Printer,Electronics,Vijayawada,61377,14668,3
+1398,22-04-2025,Arjun,Bookshelf,Furniture,Hyderabad,15250,2972,1
+1399,27-06-2025,Vikram,Study Table,Furniture,Chennai,15663,2035,9
+1400,25-06-2025,Kiran,Smartphone,Electronics,Pune,10716,2608,7
+1401,10-07-2025,Deepak,Printer,Electronics,Kochi,33139,6826,5
+1402,18-06-2025,Manish,Notebook Pack,Stationery,Coimbatore,630,109,7
+1403,13-03-2025,Divya,Mouse,Electronics,Kochi,51729,11288,10
+1404,04-05-2025,Amit,Bookshelf,Furniture,Visakhapatnam,15967,3794,2
+1405,14-12-2025,Pooja,Notebook Pack,Stationery,Visakhapatnam,2392,450,5
+1406,18-12-2025,Nikhil,Mouse,Electronics,Coimbatore,52819,12487,10
+1407,26-12-2025,Asha,Tablet,Electronics,Jaipur,33941,6061,3
+1408,19-12-2025,Manish,Bookshelf,Furniture,Delhi,30235,7418,9
+1409,10-03-2025,Amit,Office Chair,Furniture,Vijayawada,10491,2268,7
+1410,14-12-2025,Asha,Sofa,Furniture,Kolkata,33772,7609,2
+1411,15-02-2025,Asha,Printer,Electronics,Kochi,46897,10632,10
+1412,17-06-2025,Kavya,Office Chair,Furniture,Visakhapatnam,16156,2090,1
+1413,02-11-2025,Rahul,Keyboard,Electronics,Mumbai,22774,4739,4
+1414,08-12-2025,Varun,Washing Machine,Home Appliances,Jaipur,7331,860,2
+1415,24-05-2025,Asha,Ceiling Fan,Home Appliances,Bengaluru,21054,3355,1
+1416,12-03-2025,Kiran,Study Table,Furniture,Kolkata,33613,7315,6
+1417,02-06-2025,Rahul,Ceiling Fan,Home Appliances,Kolkata,39389,9008,4
+1418,10-06-2025,Arjun,Notebook Pack,Stationery,Vijayawada,1027,122,6
+1419,14-12-2025,Kavya,Laptop,Electronics,Chennai,8661,1703,7
+1420,30-11-2025,Manish,Study Table,Furniture,Delhi,17891,2986,1
+1421,19-03-2025,Rahul,Washing Machine,Home Appliances,Chennai,13509,3221,4
+1422,27-12-2025,Asha,Notebook Pack,Stationery,Jaipur,2449,542,4
+1423,07-02-2025,Suresh,Keyboard,Electronics,Jaipur,25897,6092,5
+1424,28-12-2025,Nikhil,Tablet,Electronics,Vijayawada,64291,15907,3
+1425,25-12-2025,Divya,Sofa,Furniture,Vijayawada,37268,7715,4
+1426,08-02-2025,Manish,Refrigerator,Home Appliances,Coimbatore,20352,2166,5
+1427,30-12-2025,Pooja,Mixer Grinder,Home Appliances,Hyderabad,45768,9033,9
+1428,25-04-2025,Amit,Mixer Grinder,Home Appliances,Pune,45460,11305,8
+1429,09-07-2025,Arjun,Monitor,Electronics,Visakhapatnam,11726,2087,7
+1430,23-07-2025,Asha,Bookshelf,Furniture,Kolkata,13567,2733,6
+1431,30-04-2025,Anjali,Office Chair,Furniture,Coimbatore,32149,4190,10
+1432,15-08-2025,Divya,Microwave,Home Appliances,Visakhapatnam,35329,4044,4
+1433,01-07-2025,Asha,Mixer Grinder,Home Appliances,Vijayawada,15119,1955,9
+1434,10-04-2025,Anjali,Bookshelf,Furniture,Delhi,21650,4247,4
+1435,01-05-2025,Manish,Mouse,Electronics,Delhi,1346,306,1
+1436,07-01-2025,Divya,Monitor,Electronics,Kochi,4814,974,8
+1437,17-11-2025,Kiran,Smartphone,Electronics,Kolkata,6167,976,4
+1438,24-08-2025,Asha,Printer,Electronics,Delhi,52356,10883,8
+1439,03-06-2025,Arjun,Ceiling Fan,Home Appliances,Delhi,26165,4949,6
+1440,25-12-2025,Divya,Microwave,Home Appliances,Chennai,24423,5426,2
+1441,01-01-2025,Asha,Monitor,Electronics,Kolkata,36817,4083,8
+1442,13-01-2025,Sneha,Washing Machine,Home Appliances,Coimbatore,40769,10055,5
+1443,17-12-2025,Sneha,Mixer Grinder,Home Appliances,Vijayawada,5067,537,4
+1444,17-12-2025,Neha,Office Chair,Furniture,Coimbatore,26919,6481,5
+1445,05-08-2025,Kiran,Microwave,Home Appliances,Bengaluru,38437,5706,1
+1446,23-09-2025,Neha,Bookshelf,Furniture,Kochi,33409,4001,10
+1447,24-02-2025,Pooja,Refrigerator,Home Appliances,Hyderabad,31110,5975,9
+1448,11-10-2025,Priya,Laptop,Electronics,Hyderabad,11275,2210,2
+1449,28-09-2025,Deepak,Smartphone,Electronics,Hyderabad,11197,1183,3
+1450,29-11-2025,Meena,Dining Table,Furniture,Jaipur,11890,2605,1
+1451,04-05-2025,Manish,Bookshelf,Furniture,Hyderabad,21671,4215,6
+1452,25-07-2025,Sneha,Printer,Electronics,Delhi,7108,1628,9
+1453,20-10-2025,Amit,Microwave,Home Appliances,Bengaluru,47905,6239,1
+1454,16-07-2025,Varun,Mouse,Electronics,Coimbatore,26176,5288,9
+1455,22-10-2025,Amit,Printer,Electronics,Pune,44665,10064,3
+1456,18-09-2025,Vikram,Study Table,Furniture,Hyderabad,37366,5210,7
+1457,13-12-2025,Suresh,Office Chair,Furniture,Bengaluru,31558,5049,4
+1458,28-09-2025,Neha,Sofa,Furniture,Pune,30970,3280,8
+1459,03-08-2025,Rahul,Laptop,Electronics,Pune,27663,4933,2
+1460,08-01-2025,Arjun,Refrigerator,Home Appliances,Coimbatore,5189,1068,10
+1461,29-05-2025,Deepak,Mixer Grinder,Home Appliances,Mumbai,43679,10197,2
+1462,18-01-2025,Kiran,Mixer Grinder,Home Appliances,Visakhapatnam,24175,4596,1
+1463,04-12-2025,Manish,Washing Machine,Home Appliances,Bengaluru,13102,1337,3
+1464,28-01-2025,Deepak,Office Chair,Furniture,Kochi,16113,3266,10
+1465,10-06-2025,Priya,Bookshelf,Furniture,Chennai,9217,1899,10
+1466,25-06-2025,Manish,Tablet,Electronics,Bengaluru,44006,7877,6
+1467,02-02-2025,Neha,Notebook Pack,Stationery,Kochi,1708,193,3
+1468,16-02-2025,Asha,Microwave,Home Appliances,Hyderabad,6543,1365,1
+1469,03-07-2025,Kavya,Printer,Electronics,Mumbai,14778,2953,9
+1470,28-01-2025,Priya,Dining Table,Furniture,Visakhapatnam,15489,3351,6
+1471,29-05-2025,Kiran,Study Table,Furniture,Pune,39160,5318,7
+1472,12-02-2025,Arjun,Study Table,Furniture,Visakhapatnam,23377,4037,9
+1473,07-08-2025,Anjali,Washing Machine,Home Appliances,Hyderabad,5165,720,6
+1474,11-07-2025,Kiran,Laptop,Electronics,Kolkata,54001,6272,8
+1475,16-03-2025,Anjali,Bookshelf,Furniture,Bengaluru,39904,4374,2
+1476,11-09-2025,Kavya,Study Table,Furniture,Hyderabad,35574,5390,9
+1477,04-09-2025,Priya,Dining Table,Furniture,Bengaluru,18836,4329,8
+1478,27-02-2025,Pooja,Printer,Electronics,Vijayawada,9645,1620,9
+1479,19-08-2025,Divya,Refrigerator,Home Appliances,Chennai,15670,1612,1
+1480,02-06-2025,Meena,Smartphone,Electronics,Delhi,3854,831,4
+1481,20-07-2025,Amit,Bookshelf,Furniture,Delhi,27912,4812,1
+1482,10-08-2025,Varun,Monitor,Electronics,Jaipur,37028,7220,5
+1483,12-02-2025,Manish,Keyboard,Electronics,Chennai,31916,5777,10
+1484,25-08-2025,Anjali,Keyboard,Electronics,Kolkata,9495,1048,1
+1485,26-08-2025,Deepak,Ceiling Fan,Home Appliances,Jaipur,6564,1064,3
+1486,14-01-2025,Divya,Tablet,Electronics,Jaipur,44821,9371,3
+1487,26-05-2025,Anjali,Printer,Electronics,Visakhapatnam,19722,4403,6
+1488,27-03-2025,Asha,Study Table,Furniture,Kolkata,21837,4652,3
+1489,04-04-2025,Priya,Mixer Grinder,Home Appliances,Visakhapatnam,48801,8552,2
+1490,05-03-2025,Meena,Microwave,Home Appliances,Bengaluru,10686,1124,5
+1491,20-12-2025,Rohit,Mouse,Electronics,Hyderabad,48356,9627,7
+1492,13-08-2025,Divya,Mouse,Electronics,Vijayawada,52213,11360,8
+1493,09-07-2025,Asha,Dining Table,Furniture,Jaipur,32303,7974,4
+1494,26-05-2025,Vikram,Smartphone,Electronics,Pune,54611,10650,5
+1495,26-02-2025,Asha,Printer,Electronics,Mumbai,10710,1270,3
+1496,28-04-2025,Amit,Microwave,Home Appliances,Delhi,20243,3774,4
+1497,25-04-2025,Manish,Dining Table,Furniture,Delhi,37794,4336,2
+1498,29-07-2025,Divya,Refrigerator,Home Appliances,Mumbai,48303,8615,2
+1499,19-04-2025,Rohit,Keyboard,Electronics,Kochi,40085,8936,2
+1500,02-10-2025,Divya,Smartphone,Electronics,Visakhapatnam,19462,3183,3
+1501,10-10-2025,Nikhil,Sofa,Furniture,Pune,9683,2093,9
+1502,19-06-2025,Rohit,Monitor,Electronics,Chennai,29803,7221,10
+1503,16-09-2025,Anjali,Refrigerator,Home Appliances,Bengaluru,15763,3200,3
+1504,27-02-2025,Kavya,Refrigerator,Home Appliances,Bengaluru,30156,5858,3
+1505,13-05-2025,Nikhil,Monitor,Electronics,Bengaluru,49346,5264,3
+1506,11-02-2025,Rahul,Mixer Grinder,Home Appliances,Pune,12355,1711,2
+1507,29-12-2025,Amit,Refrigerator,Home Appliances,Delhi,28639,6930,1
+1508,30-12-2025,Divya,Notebook Pack,Stationery,Bengaluru,514,71,10
+1509,06-02-2025,Manish,Mouse,Electronics,Visakhapatnam,21481,2222,8
+1510,21-03-2025,Kiran,Microwave,Home Appliances,Delhi,3660,677,10
+1511,01-09-2025,Manish,Washing Machine,Home Appliances,Hyderabad,43859,9757,2
+1512,28-02-2025,Meena,Dining Table,Furniture,Pune,41224,7354,7
+1513,11-03-2025,Priya,Ceiling Fan,Home Appliances,Bengaluru,12526,2066,5
+1514,04-07-2025,Vikram,Microwave,Home Appliances,Jaipur,37508,5790,8
+1515,10-05-2025,Vikram,Refrigerator,Home Appliances,Mumbai,16475,4065,9
+1516,01-05-2025,Asha,Laptop,Electronics,Kolkata,17358,3883,1
+1517,04-02-2025,Asha,Mouse,Electronics,Kolkata,56103,9035,6
+1518,12-04-2025,Pooja,Ceiling Fan,Home Appliances,Chennai,7919,846,2
+1519,02-12-2025,Varun,Dining Table,Furniture,Coimbatore,13413,2236,7
+1520,23-11-2025,Deepak,Keyboard,Electronics,Hyderabad,26281,6076,5
+1521,07-12-2025,Deepak,Study Table,Furniture,Bengaluru,23876,4762,3
+1522,21-09-2025,Divya,Keyboard,Electronics,Kochi,51724,9606,3
+1523,13-12-2025,Neha,Dining Table,Furniture,Delhi,37424,4610,9
+1524,13-10-2025,Kiran,Laptop,Electronics,Visakhapatnam,39178,9686,2
+1525,15-05-2025,Suresh,Ceiling Fan,Home Appliances,Delhi,16733,3712,7
+1526,26-07-2025,Kavya,Keyboard,Electronics,Delhi,53052,9314,3
+1527,16-05-2025,Priya,Mixer Grinder,Home Appliances,Jaipur,24928,5904,8
+1528,09-04-2025,Amit,Laptop,Electronics,Delhi,11457,1797,10
+1529,28-01-2025,Vikram,Dining Table,Furniture,Kolkata,37714,7205,3
+1530,13-10-2025,Suresh,Tablet,Electronics,Mumbai,18473,4362,4
+1531,04-11-2025,Manish,Washing Machine,Home Appliances,Delhi,49951,12206,1
+1532,29-04-2025,Kavya,Dining Table,Furniture,Pune,9550,1231,5
+1533,01-11-2025,Anjali,Dining Table,Furniture,Pune,11458,1384,4
+1534,02-03-2025,Amit,Study Table,Furniture,Kolkata,15047,2135,5
+1535,26-05-2025,Nikhil,Tablet,Electronics,Bengaluru,15823,3147,8
+1536,24-04-2025,Kavya,Study Table,Furniture,Kolkata,23539,3806,9
+1537,19-01-2025,Anjali,Dining Table,Furniture,Delhi,25014,2636,3
+1538,21-05-2025,Divya,Office Chair,Furniture,Mumbai,9300,1859,10
+1539,19-03-2025,Deepak,Mixer Grinder,Home Appliances,Mumbai,12540,2117,6
+1540,04-10-2025,Neha,Study Table,Furniture,Delhi,38670,6604,4
+1541,25-02-2025,Anjali,Printer,Electronics,Kochi,28892,5939,7
+1542,13-10-2025,Sneha,Washing Machine,Home Appliances,Bengaluru,20974,4927,7
+1543,30-09-2025,Pooja,Mixer Grinder,Home Appliances,Coimbatore,46434,4965,1
+1544,24-08-2025,Priya,Bookshelf,Furniture,Chennai,37558,6830,7
+1545,16-06-2025,Arjun,Notebook Pack,Stationery,Delhi,1456,340,2
+1546,03-09-2025,Arjun,Monitor,Electronics,Visakhapatnam,31940,7257,9
+1547,12-04-2025,Manish,Bookshelf,Furniture,Kolkata,10543,1243,7
+1548,01-09-2025,Asha,Bookshelf,Furniture,Bengaluru,13067,2259,2
+1549,11-03-2025,Priya,Dining Table,Furniture,Visakhapatnam,8831,2031,8
+1550,19-10-2025,Sneha,Printer,Electronics,Visakhapatnam,30857,4265,8
+1551,28-09-2025,Asha,Mixer Grinder,Home Appliances,Kochi,21953,4606,10
+1552,19-02-2025,Vikram,Microwave,Home Appliances,Mumbai,21119,2318,3
+1553,28-02-2025,Rohit,Keyboard,Electronics,Chennai,33726,7537,4
+1554,11-04-2025,Arjun,Mixer Grinder,Home Appliances,Hyderabad,24955,5521,7
+1555,30-11-2025,Priya,Bookshelf,Furniture,Kochi,12643,3108,5
+1556,20-03-2025,Divya,Sofa,Furniture,Delhi,15040,2551,10
+1557,05-07-2025,Kavya,Keyboard,Electronics,Kolkata,23326,4675,5
+1558,28-05-2025,Anjali,Study Table,Furniture,Hyderabad,17444,2994,10
+1559,22-11-2025,Rahul,Mixer Grinder,Home Appliances,Delhi,12534,1282,4
+1560,31-08-2025,Sneha,Microwave,Home Appliances,Chennai,25414,3833,3
+1561,07-06-2025,Suresh,Laptop,Electronics,Vijayawada,39392,7342,3
+1562,27-12-2025,Priya,Tablet,Electronics,Kolkata,32867,5795,2
+1563,15-04-2025,Divya,Printer,Electronics,Visakhapatnam,36323,5419,3
+1564,01-02-2025,Divya,Notebook Pack,Stationery,Bengaluru,805,127,6
+1565,22-08-2025,Asha,Printer,Electronics,Chennai,43163,5711,10
+1566,10-04-2025,Deepak,Dining Table,Furniture,Bengaluru,40622,8286,7
+1567,02-07-2025,Rahul,Tablet,Electronics,Mumbai,9838,2352,8
+1568,11-07-2025,Nikhil,Study Table,Furniture,Mumbai,11830,2627,10
+1569,24-07-2025,Pooja,Refrigerator,Home Appliances,Delhi,17442,3880,10
+1570,19-01-2025,Meena,Mixer Grinder,Home Appliances,Bengaluru,24692,3139,3
+1571,11-01-2025,Divya,Notebook Pack,Stationery,Kochi,1970,420,10
+1572,18-05-2025,Anjali,Study Table,Furniture,Vijayawada,28680,6980,9
+1573,16-08-2025,Amit,Printer,Electronics,Bengaluru,23326,5004,5
+1574,26-08-2025,Amit,Microwave,Home Appliances,Coimbatore,43826,9407,3
+1575,24-11-2025,Vikram,Refrigerator,Home Appliances,Vijayawada,37034,7571,9
+1576,03-12-2025,Sneha,Office Chair,Furniture,Kochi,31063,6682,10
+1577,27-01-2025,Arjun,Tablet,Electronics,Vijayawada,55221,8904,2
+1578,11-12-2025,Rohit,Monitor,Electronics,Pune,57733,11365,3
+1579,13-03-2025,Sneha,Microwave,Home Appliances,Chennai,46463,10809,4
+1580,16-05-2025,Kiran,Smartphone,Electronics,Visakhapatnam,13647,3219,8
+1581,23-12-2025,Divya,Laptop,Electronics,Visakhapatnam,51735,10616,3
+1582,21-09-2025,Deepak,Bookshelf,Furniture,Vijayawada,28942,4989,5
+1583,26-03-2025,Pooja,Tablet,Electronics,Kochi,57680,10893,7
+1584,23-07-2025,Meena,Tablet,Electronics,Jaipur,3043,726,7
+1585,07-07-2025,Priya,Smartphone,Electronics,Visakhapatnam,31593,7706,6
+1586,21-03-2025,Deepak,Tablet,Electronics,Kolkata,13064,1704,4
+1587,09-10-2025,Arjun,Monitor,Electronics,Pune,8291,1004,3
+1588,18-10-2025,Sneha,Microwave,Home Appliances,Delhi,12897,2908,4
+1589,16-06-2025,Varun,Microwave,Home Appliances,Kochi,23435,5324,1
+1590,23-05-2025,Neha,Study Table,Furniture,Jaipur,35600,4207,10
+1591,29-09-2025,Varun,Mixer Grinder,Home Appliances,Kolkata,17418,2538,3
+1592,02-08-2025,Rohit,Washing Machine,Home Appliances,Mumbai,29294,6224,10
+1593,14-05-2025,Pooja,Keyboard,Electronics,Kochi,24412,5464,8
+1594,05-04-2025,Divya,Tablet,Electronics,Pune,26294,3306,9
+1595,17-01-2025,Sneha,Laptop,Electronics,Coimbatore,61922,8052,3
+1596,13-10-2025,Rohit,Monitor,Electronics,Visakhapatnam,37747,6642,1
+1597,12-01-2025,Varun,Study Table,Furniture,Visakhapatnam,18553,2067,1
+1598,24-09-2025,Neha,Bookshelf,Furniture,Chennai,39176,6982,4
+1599,02-02-2025,Kavya,Sofa,Furniture,Jaipur,26531,3485,9
+1600,05-12-2025,Manish,Monitor,Electronics,Bengaluru,27486,4419,7
+1601,12-10-2025,Suresh,Refrigerator,Home Appliances,Jaipur,43651,8008,10
+1602,02-05-2025,Arjun,Notebook Pack,Stationery,Visakhapatnam,2187,251,8
+1603,12-05-2025,Rahul,Ceiling Fan,Home Appliances,Mumbai,41386,10222,1
+1604,09-05-2025,Rohit,Tablet,Electronics,Vijayawada,9887,2307,5
+1605,20-01-2025,Priya,Microwave,Home Appliances,Hyderabad,19633,2377,4
+1606,20-06-2025,Priya,Refrigerator,Home Appliances,Visakhapatnam,41511,7567,2
+1607,20-09-2025,Arjun,Notebook Pack,Stationery,Kolkata,1044,132,7
+1608,21-11-2025,Asha,Keyboard,Electronics,Mumbai,64644,12464,3
+1609,15-03-2025,Neha,Washing Machine,Home Appliances,Mumbai,6685,1499,6
+1610,23-05-2025,Deepak,Ceiling Fan,Home Appliances,Coimbatore,8659,1074,4
+1611,21-01-2025,Kavya,Keyboard,Electronics,Jaipur,18677,2608,5
+1612,21-12-2025,Anjali,Mixer Grinder,Home Appliances,Bengaluru,26950,3068,9
+1613,02-02-2025,Rohit,Microwave,Home Appliances,Bengaluru,33943,4229,1
+1614,08-05-2025,Sneha,Tablet,Electronics,Chennai,58873,14445,1
+1615,01-05-2025,Rahul,Bookshelf,Furniture,Kochi,29581,7328,4
+1616,18-11-2025,Kavya,Laptop,Electronics,Bengaluru,53133,10856,5
+1617,02-07-2025,Manish,Refrigerator,Home Appliances,Chennai,17358,3107,6
+1618,20-07-2025,Divya,Smartphone,Electronics,Coimbatore,49758,7017,6
+1619,06-05-2025,Nikhil,Notebook Pack,Stationery,Kochi,2036,455,4
+1620,15-10-2025,Amit,Tablet,Electronics,Bengaluru,31393,3703,5
+1621,05-02-2025,Divya,Keyboard,Electronics,Jaipur,10309,1305,5
+1622,05-04-2025,Priya,Tablet,Electronics,Chennai,6986,1565,1
+1623,31-05-2025,Neha,Mixer Grinder,Home Appliances,Jaipur,11812,2134,9
+1624,23-01-2025,Manish,Keyboard,Electronics,Kochi,48019,6014,1
+1625,08-10-2025,Rahul,Study Table,Furniture,Hyderabad,17805,3982,4
+1626,30-03-2025,Neha,Keyboard,Electronics,Bengaluru,26751,4168,3
+1627,28-11-2025,Vikram,Smartphone,Electronics,Bengaluru,50289,5739,1
+1628,20-05-2025,Pooja,Mouse,Electronics,Mumbai,43342,6394,8
+1629,31-03-2025,Kavya,Ceiling Fan,Home Appliances,Mumbai,9516,1060,7
+1630,14-10-2025,Anjali,Sofa,Furniture,Coimbatore,43445,4816,9
+1631,31-10-2025,Arjun,Tablet,Electronics,Hyderabad,5954,1302,9
+1632,04-04-2025,Priya,Refrigerator,Home Appliances,Kochi,34932,8636,6
+1633,28-08-2025,Priya,Ceiling Fan,Home Appliances,Kochi,45659,7422,8
+1634,15-02-2025,Divya,Bookshelf,Furniture,Coimbatore,36208,7296,2
+1635,22-03-2025,Suresh,Notebook Pack,Stationery,Jaipur,750,75,5
+1636,01-05-2025,Anjali,Study Table,Furniture,Coimbatore,43125,4646,8
+1637,18-02-2025,Arjun,Mixer Grinder,Home Appliances,Jaipur,4762,1064,9
+1638,11-07-2025,Amit,Printer,Electronics,Bengaluru,53083,13215,7
+1639,17-12-2025,Anjali,Microwave,Home Appliances,Jaipur,4754,946,1
+1640,22-11-2025,Neha,Office Chair,Furniture,Delhi,17417,2707,4
+1641,26-11-2025,Manish,Mixer Grinder,Home Appliances,Kochi,26802,5230,10
+1642,01-11-2025,Neha,Smartphone,Electronics,Delhi,42899,7868,3
+1643,08-10-2025,Meena,Refrigerator,Home Appliances,Vijayawada,38709,7431,5
+1644,11-09-2025,Kiran,Printer,Electronics,Delhi,23517,5590,2
+1645,11-04-2025,Sneha,Mouse,Electronics,Kochi,45367,10371,8
+1646,19-02-2025,Rahul,Smartphone,Electronics,Vijayawada,57535,14117,1
+1647,02-11-2025,Anjali,Monitor,Electronics,Bengaluru,26482,2836,8
+1648,23-09-2025,Vikram,Refrigerator,Home Appliances,Bengaluru,7400,1162,3
+1649,19-06-2025,Kavya,Washing Machine,Home Appliances,Visakhapatnam,29831,6090,10
+1650,19-12-2025,Deepak,Ceiling Fan,Home Appliances,Mumbai,49248,5238,9
+1651,09-06-2025,Neha,Dining Table,Furniture,Jaipur,20655,3794,7
+1652,01-02-2025,Manish,Study Table,Furniture,Pune,39293,8178,10
+1653,08-12-2025,Amit,Office Chair,Furniture,Coimbatore,44807,6309,10
+1654,10-06-2025,Pooja,Microwave,Home Appliances,Visakhapatnam,34059,7563,2
+1655,01-06-2025,Meena,Mixer Grinder,Home Appliances,Kochi,20927,3156,3
+1656,24-11-2025,Manish,Printer,Electronics,Delhi,48674,9737,7
+1657,21-04-2025,Neha,Dining Table,Furniture,Mumbai,33116,7292,5
+1658,30-06-2025,Rohit,Bookshelf,Furniture,Delhi,40096,7085,9
+1659,03-09-2025,Deepak,Bookshelf,Furniture,Visakhapatnam,26227,4189,2
+1660,28-09-2025,Kavya,Bookshelf,Furniture,Bengaluru,7801,1002,5
+1661,26-07-2025,Nikhil,Study Table,Furniture,Chennai,16767,1746,1
+1662,16-12-2025,Manish,Smartphone,Electronics,Chennai,10802,2176,10
+1663,26-04-2025,Asha,Laptop,Electronics,Coimbatore,18443,4042,10
+1664,25-09-2025,Varun,Study Table,Furniture,Pune,27772,4940,1
+1665,09-06-2025,Sneha,Laptop,Electronics,Delhi,24788,6172,7
+1666,25-01-2025,Divya,Microwave,Home Appliances,Visakhapatnam,6806,941,10
+1667,22-03-2025,Varun,Microwave,Home Appliances,Chennai,23109,5571,4
+1668,02-02-2025,Priya,Tablet,Electronics,Visakhapatnam,34566,8496,10
+1669,01-03-2025,Neha,Mouse,Electronics,Bengaluru,51991,7699,1
+1670,10-03-2025,Kavya,Refrigerator,Home Appliances,Pune,37543,6848,3
+1671,27-04-2025,Asha,Laptop,Electronics,Pune,58815,10165,3
+1672,18-08-2025,Deepak,Ceiling Fan,Home Appliances,Hyderabad,8671,1008,8
+1673,25-05-2025,Priya,Washing Machine,Home Appliances,Kolkata,16276,2242,7
+1674,01-05-2025,Varun,Office Chair,Furniture,Pune,41116,8436,9
+1675,28-07-2025,Deepak,Refrigerator,Home Appliances,Vijayawada,6362,1416,8
+1676,06-02-2025,Deepak,Printer,Electronics,Jaipur,42400,7274,9
+1677,22-09-2025,Varun,Smartphone,Electronics,Kochi,19432,4379,3
+1678,08-08-2025,Pooja,Microwave,Home Appliances,Mumbai,6889,1582,2
+1679,10-06-2025,Divya,Office Chair,Furniture,Delhi,38555,6186,2
+1680,21-07-2025,Divya,Study Table,Furniture,Mumbai,42160,4743,4
+1681,08-12-2025,Deepak,Study Table,Furniture,Pune,10346,2260,5
+1682,05-10-2025,Sneha,Printer,Electronics,Visakhapatnam,12943,1310,2
+1683,27-04-2025,Divya,Microwave,Home Appliances,Hyderabad,18894,4195,9
+1684,14-03-2025,Anjali,Bookshelf,Furniture,Visakhapatnam,36491,4540,10
+1685,21-11-2025,Kavya,Washing Machine,Home Appliances,Coimbatore,30631,4352,10
+1686,13-05-2025,Kavya,Printer,Electronics,Pune,46854,10812,1
+1687,23-10-2025,Suresh,Mouse,Electronics,Jaipur,33652,6275,6
+1688,26-04-2025,Priya,Printer,Electronics,Jaipur,11594,1529,5
+1689,12-09-2025,Deepak,Refrigerator,Home Appliances,Jaipur,8551,1113,8
+1690,25-10-2025,Anjali,Ceiling Fan,Home Appliances,Hyderabad,16067,3221,3
+1691,29-08-2025,Vikram,Mouse,Electronics,Bengaluru,36136,8540,4
+1692,04-06-2025,Anjali,Microwave,Home Appliances,Bengaluru,44317,7737,6
+1693,30-05-2025,Meena,Ceiling Fan,Home Appliances,Hyderabad,47342,8693,6
+1694,07-01-2025,Rahul,Refrigerator,Home Appliances,Vijayawada,16106,3484,5
+1695,06-03-2025,Suresh,Mixer Grinder,Home Appliances,Visakhapatnam,46791,11214,1
+1696,07-04-2025,Arjun,Ceiling Fan,Home Appliances,Visakhapatnam,45908,6901,3
+1697,09-04-2025,Amit,Smartphone,Electronics,Pune,20425,2900,3
+1698,13-10-2025,Nikhil,Mixer Grinder,Home Appliances,Kolkata,28928,4755,5
+1699,10-10-2025,Rahul,Study Table,Furniture,Mumbai,20235,2321,9
+1700,12-08-2025,Pooja,Mixer Grinder,Home Appliances,Delhi,3244,525,3
+1701,14-08-2025,Rohit,Ceiling Fan,Home Appliances,Kolkata,4614,539,9
+1702,22-11-2025,Kavya,Notebook Pack,Stationery,Chennai,2707,605,5
+1703,15-03-2025,Anjali,Monitor,Electronics,Delhi,13794,1689,5
+1704,12-10-2025,Meena,Tablet,Electronics,Kochi,6416,1496,10
+1705,06-12-2025,Varun,Refrigerator,Home Appliances,Visakhapatnam,10742,1445,3
+1706,14-12-2025,Arjun,Mixer Grinder,Home Appliances,Jaipur,34583,8316,3
+1707,28-09-2025,Suresh,Monitor,Electronics,Jaipur,9581,991,10
+1708,07-09-2025,Varun,Ceiling Fan,Home Appliances,Delhi,23314,3906,6
+1709,08-03-2025,Meena,Monitor,Electronics,Bengaluru,16383,1872,10
+1710,01-05-2025,Amit,Bookshelf,Furniture,Pune,23634,5271,2
+1711,17-02-2025,Vikram,Office Chair,Furniture,Vijayawada,25966,3201,9
+1712,19-08-2025,Meena,Study Table,Furniture,Delhi,22614,4588,5
+1713,05-06-2025,Arjun,Keyboard,Electronics,Vijayawada,4512,911,7
+1714,01-05-2025,Arjun,Washing Machine,Home Appliances,Jaipur,31708,7505,8
+1715,15-03-2025,Kiran,Monitor,Electronics,Jaipur,27293,4392,4
+1716,01-03-2025,Priya,Printer,Electronics,Mumbai,59905,12184,7
+1717,28-11-2025,Divya,Monitor,Electronics,Jaipur,51860,8574,1
+1718,29-05-2025,Kiran,Notebook Pack,Stationery,Kochi,703,86,6
+1719,31-05-2025,Arjun,Washing Machine,Home Appliances,Delhi,8058,900,2
+1720,30-12-2025,Kiran,Keyboard,Electronics,Bengaluru,10273,2440,4
+1721,15-10-2025,Kavya,Washing Machine,Home Appliances,Vijayawada,12977,1561,10
+1722,06-06-2025,Anjali,Washing Machine,Home Appliances,Mumbai,31185,6277,1
+1723,30-10-2025,Sneha,Mouse,Electronics,Jaipur,17015,3205,1
+1724,05-07-2025,Sneha,Washing Machine,Home Appliances,Jaipur,16186,3320,7
+1725,30-07-2025,Rahul,Mixer Grinder,Home Appliances,Jaipur,22279,4546,7
+1726,15-03-2025,Amit,Microwave,Home Appliances,Kolkata,9653,1278,5
+1727,21-04-2025,Divya,Sofa,Furniture,Jaipur,11163,1780,10
+1728,28-02-2025,Deepak,Notebook Pack,Stationery,Hyderabad,2791,505,4
+1729,18-11-2025,Rohit,Sofa,Furniture,Mumbai,6961,1117,5
+1730,20-12-2025,Manish,Smartphone,Electronics,Chennai,35685,6939,2
+1731,09-09-2025,Asha,Printer,Electronics,Pune,34326,4185,3
+1732,02-01-2025,Sneha,Office Chair,Furniture,Bengaluru,22431,2829,4
+1733,12-03-2025,Priya,Washing Machine,Home Appliances,Jaipur,46970,8519,2
+1734,20-11-2025,Nikhil,Microwave,Home Appliances,Chennai,42480,8126,10
+1735,17-10-2025,Manish,Sofa,Furniture,Jaipur,31430,6465,2
+1736,14-06-2025,Deepak,Bookshelf,Furniture,Pune,25762,5126,4
+1737,13-11-2025,Rohit,Printer,Electronics,Chennai,41636,6179,2
+1738,27-03-2025,Asha,Keyboard,Electronics,Visakhapatnam,24592,2696,1
+1739,11-07-2025,Deepak,Washing Machine,Home Appliances,Kochi,13946,1805,7
+1740,16-03-2025,Meena,Bookshelf,Furniture,Bengaluru,40114,9788,7
+1741,12-04-2025,Meena,Mouse,Electronics,Pune,57537,10011,6
+1742,07-03-2025,Kavya,Study Table,Furniture,Coimbatore,7057,852,6
+1743,03-10-2025,Suresh,Printer,Electronics,Hyderabad,30759,3874,8
+1744,02-11-2025,Kavya,Notebook Pack,Stationery,Kochi,1446,194,6
+1745,06-01-2025,Varun,Microwave,Home Appliances,Chennai,7363,915,5
+1746,05-06-2025,Amit,Office Chair,Furniture,Mumbai,12202,2475,10
+1747,13-08-2025,Priya,Laptop,Electronics,Kolkata,34450,5774,4
+1748,09-12-2025,Asha,Ceiling Fan,Home Appliances,Delhi,40525,7099,3
+1749,30-05-2025,Vikram,Printer,Electronics,Visakhapatnam,6879,927,2
+1750,15-01-2025,Pooja,Printer,Electronics,Kolkata,53369,13174,6
+1751,15-10-2025,Suresh,Dining Table,Furniture,Chennai,6265,1249,5
+1752,16-01-2025,Neha,Study Table,Furniture,Pune,20356,3823,5
+1753,02-11-2025,Kavya,Washing Machine,Home Appliances,Coimbatore,9613,1612,9
+1754,17-02-2025,Amit,Tablet,Electronics,Bengaluru,58956,7492,7
+1755,12-10-2025,Pooja,Ceiling Fan,Home Appliances,Coimbatore,11951,2777,2
+1756,06-05-2025,Suresh,Tablet,Electronics,Pune,52806,5803,6
+1757,03-06-2025,Anjali,Office Chair,Furniture,Visakhapatnam,43731,9626,7
+1758,09-08-2025,Arjun,Bookshelf,Furniture,Visakhapatnam,43652,6985,2
+1759,26-06-2025,Deepak,Study Table,Furniture,Kochi,28405,6427,6
+1760,17-10-2025,Neha,Ceiling Fan,Home Appliances,Kolkata,36819,4421,8
+1761,23-06-2025,Sneha,Laptop,Electronics,Delhi,51830,9101,2
+1762,10-03-2025,Manish,Office Chair,Furniture,Kolkata,25045,5089,4
+1763,15-05-2025,Manish,Printer,Electronics,Bengaluru,37389,4491,1
+1764,01-08-2025,Anjali,Washing Machine,Home Appliances,Pune,39528,5292,4
+1765,18-11-2025,Arjun,Washing Machine,Home Appliances,Delhi,33543,3593,3
+1766,28-09-2025,Neha,Laptop,Electronics,Coimbatore,52974,7492,6
+1767,09-06-2025,Pooja,Dining Table,Furniture,Chennai,17674,3192,6
+1768,05-09-2025,Varun,Refrigerator,Home Appliances,Coimbatore,20617,2584,4
+1769,10-09-2025,Suresh,Bookshelf,Furniture,Jaipur,21998,3326,3
+1770,10-08-2025,Sneha,Tablet,Electronics,Bengaluru,57054,12060,7
+1771,01-09-2025,Nikhil,Keyboard,Electronics,Visakhapatnam,36318,5500,5
+1772,06-02-2025,Manish,Tablet,Electronics,Chennai,4985,1118,7
+1773,26-12-2025,Amit,Smartphone,Electronics,Kolkata,48864,6115,8
+1774,14-10-2025,Meena,Mixer Grinder,Home Appliances,Visakhapatnam,8109,1275,1
+1775,12-03-2025,Rahul,Dining Table,Furniture,Pune,43402,9041,1
+1776,28-12-2025,Arjun,Washing Machine,Home Appliances,Vijayawada,46854,5685,2
+1777,25-12-2025,Deepak,Mixer Grinder,Home Appliances,Delhi,31058,5508,1
+1778,26-11-2025,Priya,Microwave,Home Appliances,Mumbai,43130,5005,8
+1779,25-05-2025,Neha,Notebook Pack,Stationery,Kolkata,2779,588,9
+1780,08-11-2025,Amit,Dining Table,Furniture,Delhi,33218,7066,1
+1781,24-09-2025,Amit,Sofa,Furniture,Kolkata,34659,7431,2
+1782,29-08-2025,Pooja,Smartphone,Electronics,Visakhapatnam,33682,4377,10
+1783,10-02-2025,Anjali,Bookshelf,Furniture,Visakhapatnam,16796,2378,1
+1784,17-10-2025,Kiran,Mouse,Electronics,Chennai,58370,11533,6
+1785,14-01-2025,Nikhil,Mixer Grinder,Home Appliances,Mumbai,10252,1881,10
+1786,03-11-2025,Varun,Bookshelf,Furniture,Bengaluru,27314,3196,5
+1787,14-02-2025,Divya,Laptop,Electronics,Hyderabad,56563,6818,6
+1788,01-03-2025,Pooja,Mixer Grinder,Home Appliances,Delhi,25464,5094,4
+1789,17-11-2025,Rohit,Dining Table,Furniture,Hyderabad,22541,2696,2
+1790,30-12-2025,Vikram,Bookshelf,Furniture,Delhi,11297,2156,2
+1791,05-04-2025,Amit,Washing Machine,Home Appliances,Coimbatore,29669,7220,1
+1792,07-01-2025,Suresh,Laptop,Electronics,Chennai,46699,8254,7
+1793,12-03-2025,Neha,Printer,Electronics,Mumbai,35992,7164,7
+1794,10-01-2025,Divya,Refrigerator,Home Appliances,Pune,17202,2372,9
+1795,08-10-2025,Amit,Washing Machine,Home Appliances,Hyderabad,37810,5249,8
+1796,26-05-2025,Divya,Sofa,Furniture,Hyderabad,21047,3116,1
+1797,13-12-2025,Deepak,Notebook Pack,Stationery,Chennai,1243,249,2
+1798,26-02-2025,Deepak,Ceiling Fan,Home Appliances,Chennai,14584,2791,7
+1799,24-12-2025,Pooja,Laptop,Electronics,Coimbatore,20421,2657,1
+1800,09-10-2025,Asha,Office Chair,Furniture,Jaipur,19116,2495,2
+1801,19-05-2025,Meena,Tablet,Electronics,Mumbai,14082,1573,5
+1802,19-12-2025,Kavya,Bookshelf,Furniture,Kolkata,12251,2998,5
+1803,12-12-2025,Manish,Sofa,Furniture,Kochi,34243,4444,1
+1804,11-07-2025,Asha,Washing Machine,Home Appliances,Kochi,6380,831,4
+1805,07-11-2025,Kiran,Ceiling Fan,Home Appliances,Kochi,25704,3078,5
+1806,09-08-2025,Neha,Refrigerator,Home Appliances,Chennai,27688,4956,2
+1807,21-10-2025,Pooja,Mixer Grinder,Home Appliances,Visakhapatnam,11951,2966,3
+1808,29-03-2025,Nikhil,Notebook Pack,Stationery,Kolkata,2251,296,9
+1809,10-05-2025,Varun,Refrigerator,Home Appliances,Visakhapatnam,22182,5198,5
+1810,25-08-2025,Pooja,Sofa,Furniture,Delhi,26529,3747,10
+1811,08-01-2025,Anjali,Bookshelf,Furniture,Bengaluru,25788,2821,7
+1812,03-12-2025,Anjali,Laptop,Electronics,Mumbai,57984,13622,9
+1813,21-09-2025,Asha,Office Chair,Furniture,Coimbatore,31737,5329,7
+1814,24-11-2025,Amit,Office Chair,Furniture,Bengaluru,18263,2067,9
+1815,15-07-2025,Amit,Tablet,Electronics,Vijayawada,2461,577,5
+1816,04-05-2025,Pooja,Mouse,Electronics,Vijayawada,63269,7408,7
+1817,25-10-2025,Divya,Smartphone,Electronics,Visakhapatnam,52585,9028,3
+1818,19-07-2025,Suresh,Mouse,Electronics,Hyderabad,48216,11640,9
+1819,02-11-2025,Kavya,Sofa,Furniture,Jaipur,40637,5364,10
+1820,21-05-2025,Rahul,Dining Table,Furniture,Coimbatore,20063,4903,2
+1821,19-11-2025,Suresh,Study Table,Furniture,Vijayawada,36264,4995,8
+1822,26-10-2025,Anjali,Study Table,Furniture,Pune,5709,1286,9
+1823,11-07-2025,Kavya,Bookshelf,Furniture,Vijayawada,13098,1829,6
+1824,05-09-2025,Sneha,Mouse,Electronics,Jaipur,53207,6018,10
+1825,02-06-2025,Divya,Refrigerator,Home Appliances,Chennai,6147,1277,5
+1826,06-08-2025,Neha,Mouse,Electronics,Delhi,13578,2764,9
+1827,03-10-2025,Asha,Notebook Pack,Stationery,Visakhapatnam,1690,244,3
+1828,04-09-2025,Asha,Printer,Electronics,Pune,18915,4406,4
+1829,18-12-2025,Arjun,Bookshelf,Furniture,Mumbai,25569,4057,5
+1830,18-03-2025,Amit,Bookshelf,Furniture,Delhi,42976,6284,7
+1831,24-10-2025,Rohit,Monitor,Electronics,Mumbai,42248,4657,4
+1832,15-01-2025,Kiran,Office Chair,Furniture,Visakhapatnam,40930,9284,8
+1833,18-01-2025,Suresh,Refrigerator,Home Appliances,Jaipur,29213,6933,9
+1834,20-09-2025,Kiran,Ceiling Fan,Home Appliances,Visakhapatnam,39002,7945,10
+1835,01-08-2025,Manish,Keyboard,Electronics,Coimbatore,53082,8493,9
+1836,09-05-2025,Deepak,Ceiling Fan,Home Appliances,Pune,29986,3599,9
+1837,25-10-2025,Manish,Bookshelf,Furniture,Delhi,8712,1932,9
+1838,05-11-2025,Manish,Office Chair,Furniture,Bengaluru,36706,4249,8
+1839,30-05-2025,Sneha,Sofa,Furniture,Visakhapatnam,19954,1998,10
+1840,29-03-2025,Nikhil,Bookshelf,Furniture,Kolkata,19097,3334,7
+1841,29-01-2025,Pooja,Mouse,Electronics,Bengaluru,26297,5650,6
+1842,16-05-2025,Rahul,Tablet,Electronics,Kochi,9025,1394,10
+1843,18-12-2025,Sneha,Tablet,Electronics,Vijayawada,30803,3753,10
+1844,02-01-2025,Divya,Bookshelf,Furniture,Chennai,6027,1194,5
+1845,17-05-2025,Nikhil,Smartphone,Electronics,Mumbai,33538,8355,7
+1846,15-07-2025,Meena,Washing Machine,Home Appliances,Kolkata,36833,5479,2
+1847,27-08-2025,Varun,Office Chair,Furniture,Mumbai,17218,3932,10
+1848,07-12-2025,Pooja,Monitor,Electronics,Kolkata,58340,14466,9
+1849,22-10-2025,Asha,Tablet,Electronics,Hyderabad,13980,2633,5
+1850,21-11-2025,Meena,Printer,Electronics,Jaipur,10659,1846,6
+1851,19-02-2025,Manish,Dining Table,Furniture,Vijayawada,28586,4745,1
+1852,25-05-2025,Sneha,Monitor,Electronics,Mumbai,41739,7277,2
+1853,06-07-2025,Nikhil,Mixer Grinder,Home Appliances,Delhi,34779,7982,8
+1854,19-08-2025,Sneha,Laptop,Electronics,Chennai,28653,6500,9
+1855,05-08-2025,Divya,Refrigerator,Home Appliances,Delhi,45202,8324,6
+1856,07-07-2025,Sneha,Laptop,Electronics,Pune,44347,6777,2
+1857,29-06-2025,Nikhil,Laptop,Electronics,Pune,8345,1769,5
+1858,23-10-2025,Divya,Sofa,Furniture,Bengaluru,40490,7475,9
+1859,11-11-2025,Pooja,Printer,Electronics,Mumbai,20101,2493,1
+1860,10-07-2025,Nikhil,Washing Machine,Home Appliances,Pune,12714,2677,5
+1861,27-10-2025,Rohit,Washing Machine,Home Appliances,Pune,14111,2216,2
+1862,06-12-2025,Neha,Bookshelf,Furniture,Jaipur,8697,1309,10
+1863,18-11-2025,Manish,Mixer Grinder,Home Appliances,Vijayawada,29612,5748,8
+1864,13-06-2025,Rohit,Mixer Grinder,Home Appliances,Hyderabad,38674,9289,6
+1865,23-12-2025,Rahul,Refrigerator,Home Appliances,Delhi,48300,5739,1
+1866,12-12-2025,Arjun,Monitor,Electronics,Kolkata,15860,1928,1
+1867,28-04-2025,Deepak,Ceiling Fan,Home Appliances,Mumbai,14297,1448,7
+1868,25-05-2025,Amit,Laptop,Electronics,Hyderabad,2451,257,9
+1869,11-11-2025,Nikhil,Smartphone,Electronics,Chennai,42174,4368,9
+1870,30-09-2025,Sneha,Washing Machine,Home Appliances,Delhi,6869,1676,7
+1871,26-01-2025,Sneha,Washing Machine,Home Appliances,Vijayawada,5839,1083,3
+1872,30-12-2025,Divya,Microwave,Home Appliances,Kolkata,29175,4095,7
+1873,30-11-2025,Deepak,Microwave,Home Appliances,Chennai,30213,4577,3
+1874,10-04-2025,Varun,Mouse,Electronics,Kochi,9357,1611,5
+1875,27-02-2025,Neha,Sofa,Furniture,Bengaluru,44877,7726,3
+1876,19-10-2025,Asha,Monitor,Electronics,Coimbatore,62043,6984,2
+1877,01-01-2025,Arjun,Keyboard,Electronics,Delhi,10973,1573,4
+1878,15-06-2025,Deepak,Refrigerator,Home Appliances,Delhi,27548,3411,3
+1879,04-09-2025,Rahul,Sofa,Furniture,Mumbai,16662,3817,6
+1880,27-10-2025,Kavya,Study Table,Furniture,Bengaluru,30420,5956,3
+1881,10-01-2025,Arjun,Tablet,Electronics,Hyderabad,49979,10804,1
+1882,23-08-2025,Vikram,Sofa,Furniture,Coimbatore,5205,701,1
+1883,15-04-2025,Varun,Study Table,Furniture,Coimbatore,11301,1369,1
+1884,17-07-2025,Meena,Tablet,Electronics,Visakhapatnam,58070,7161,7
+1885,22-11-2025,Arjun,Refrigerator,Home Appliances,Mumbai,47918,8242,5
+1886,24-02-2025,Nikhil,Monitor,Electronics,Hyderabad,24569,6077,4
+1887,28-08-2025,Sneha,Smartphone,Electronics,Kochi,47528,11772,6
+1888,27-06-2025,Varun,Monitor,Electronics,Kochi,55360,7308,1
+1889,28-06-2025,Sneha,Monitor,Electronics,Visakhapatnam,27539,5594,2
+1890,27-09-2025,Asha,Mouse,Electronics,Hyderabad,3959,407,7
+1891,02-09-2025,Deepak,Smartphone,Electronics,Kochi,18756,3021,9
+1892,02-09-2025,Manish,Microwave,Home Appliances,Vijayawada,21186,3794,4
+1893,02-06-2025,Anjali,Ceiling Fan,Home Appliances,Jaipur,41606,10152,1
+1894,27-12-2025,Pooja,Laptop,Electronics,Visakhapatnam,2689,364,3
+1895,18-05-2025,Divya,Bookshelf,Furniture,Coimbatore,10256,1518,3
+1896,08-03-2025,Amit,Printer,Electronics,Jaipur,52228,5581,5
+1897,26-06-2025,Arjun,Keyboard,Electronics,Pune,20490,3304,8
+1898,22-09-2025,Kiran,Laptop,Electronics,Pune,11184,1225,2
+1899,16-10-2025,Kiran,Bookshelf,Furniture,Hyderabad,23304,2544,10
+1900,31-12-2025,Nikhil,Keyboard,Electronics,Chennai,35774,7029,7
+1901,25-07-2025,Kavya,Laptop,Electronics,Coimbatore,31863,3716,6
+1902,07-04-2025,Varun,Monitor,Electronics,Bengaluru,60936,8447,2
+1903,02-11-2025,Arjun,Smartphone,Electronics,Kochi,46474,10532,7
+1904,20-06-2025,Arjun,Smartphone,Electronics,Pune,13432,1844,5
+1905,20-07-2025,Anjali,Keyboard,Electronics,Kolkata,50824,5587,9
+1906,02-02-2025,Priya,Tablet,Electronics,Hyderabad,15329,1647,4
+1907,03-04-2025,Vikram,Refrigerator,Home Appliances,Delhi,43766,7417,8
+1908,06-03-2025,Rohit,Mixer Grinder,Home Appliances,Vijayawada,22060,3989,3
+1909,06-10-2025,Rohit,Bookshelf,Furniture,Coimbatore,31922,7632,5
+1910,04-09-2025,Suresh,Refrigerator,Home Appliances,Hyderabad,28433,4806,10
+1911,18-10-2025,Suresh,Smartphone,Electronics,Pune,6002,1251,4
+1912,28-11-2025,Pooja,Monitor,Electronics,Delhi,34169,3791,8
+1913,24-11-2025,Varun,Mouse,Electronics,Bengaluru,12550,2335,6
+1914,01-10-2025,Kiran,Monitor,Electronics,Kochi,36396,7888,10
+1915,27-04-2025,Arjun,Office Chair,Furniture,Hyderabad,17194,2508,7
+1916,26-06-2025,Neha,Monitor,Electronics,Visakhapatnam,13463,2861,2
+1917,10-01-2025,Sneha,Smartphone,Electronics,Chennai,38392,6393,4
+1918,26-10-2025,Divya,Office Chair,Furniture,Mumbai,16192,2619,7
+1919,01-03-2025,Pooja,Mouse,Electronics,Mumbai,48438,10632,6
+1920,13-03-2025,Varun,Monitor,Electronics,Vijayawada,54174,6911,3
+1921,07-03-2025,Suresh,Ceiling Fan,Home Appliances,Vijayawada,48340,9985,8
+1922,10-11-2025,Sneha,Keyboard,Electronics,Mumbai,35285,3957,3
+1923,19-02-2025,Manish,Dining Table,Furniture,Visakhapatnam,25339,3163,10
+1924,09-02-2025,Manish,Bookshelf,Furniture,Hyderabad,5836,1417,9
+1925,24-07-2025,Kavya,Refrigerator,Home Appliances,Kochi,31855,4620,6
+1926,16-06-2025,Pooja,Ceiling Fan,Home Appliances,Chennai,32664,8135,2
+1927,22-10-2025,Neha,Sofa,Furniture,Vijayawada,9583,1553,5
+1928,16-12-2025,Nikhil,Bookshelf,Furniture,Kolkata,23514,3012,2
+1929,15-07-2025,Deepak,Study Table,Furniture,Coimbatore,27255,3303,9
+1930,13-11-2025,Suresh,Keyboard,Electronics,Mumbai,45023,9657,6
+1931,13-02-2025,Deepak,Laptop,Electronics,Kochi,23403,4433,1
+1932,31-07-2025,Divya,Laptop,Electronics,Delhi,38868,5434,4
+1933,03-06-2025,Vikram,Smartphone,Electronics,Vijayawada,32521,6740,5
+1934,20-06-2025,Priya,Study Table,Furniture,Kolkata,21490,2962,9
+1935,29-10-2025,Kiran,Notebook Pack,Stationery,Pune,2361,277,4
+1936,27-03-2025,Rahul,Study Table,Furniture,Kochi,21067,5062,2
+1937,27-03-2025,Anjali,Dining Table,Furniture,Coimbatore,43267,10079,5
+1938,30-06-2025,Anjali,Bookshelf,Furniture,Coimbatore,13844,3392,2
+1939,17-02-2025,Pooja,Notebook Pack,Stationery,Kolkata,235,51,1
+1940,11-03-2025,Rohit,Laptop,Electronics,Bengaluru,35255,4132,6
+1941,08-08-2025,Nikhil,Microwave,Home Appliances,Jaipur,23408,2950,7
+1942,30-04-2025,Vikram,Bookshelf,Furniture,Vijayawada,32811,6115,6
+1943,02-02-2025,Divya,Refrigerator,Home Appliances,Hyderabad,48825,10301,10
+1944,10-01-2025,Anjali,Laptop,Electronics,Vijayawada,26306,5334,6
+1945,08-08-2025,Deepak,Laptop,Electronics,Kolkata,61386,8116,10
+1946,10-09-2025,Anjali,Printer,Electronics,Jaipur,28590,3432,4
+1947,04-05-2025,Meena,Tablet,Electronics,Bengaluru,3330,400,10
+1948,30-06-2025,Kavya,Bookshelf,Furniture,Vijayawada,6841,770,4
+1949,16-06-2025,Anjali,Washing Machine,Home Appliances,Bengaluru,32035,5063,1
+1950,21-05-2025,Kavya,Smartphone,Electronics,Chennai,15151,2367,5
+1951,04-02-2025,Asha,Laptop,Electronics,Coimbatore,15761,2899,3
+1952,02-08-2025,Nikhil,Laptop,Electronics,Mumbai,53525,9635,9
+1953,03-05-2025,Meena,Monitor,Electronics,Bengaluru,60215,9136,4
+1954,14-01-2025,Pooja,Mouse,Electronics,Kochi,51135,8047,10
+1955,04-12-2025,Neha,Ceiling Fan,Home Appliances,Jaipur,46356,5530,1
+1956,16-08-2025,Rohit,Monitor,Electronics,Delhi,9938,2086,6
+1957,27-08-2025,Suresh,Notebook Pack,Stationery,Pune,689,159,10
+1958,07-06-2025,Amit,Sofa,Furniture,Visakhapatnam,28468,6591,4
+1959,03-07-2025,Anjali,Bookshelf,Furniture,Pune,17018,4165,2
+1960,12-09-2025,Vikram,Laptop,Electronics,Mumbai,37853,6458,8
+1961,29-04-2025,Divya,Smartphone,Electronics,Bengaluru,9189,1001,10
+1962,25-01-2025,Anjali,Office Chair,Furniture,Pune,23606,4213,1
+1963,29-03-2025,Priya,Sofa,Furniture,Bengaluru,8380,1912,3
+1964,05-05-2025,Asha,Monitor,Electronics,Coimbatore,2468,556,9
+1965,26-12-2025,Nikhil,Bookshelf,Furniture,Kolkata,42546,5862,7
+1966,05-06-2025,Sneha,Keyboard,Electronics,Delhi,40274,9311,10
+1967,08-03-2025,Manish,Monitor,Electronics,Visakhapatnam,13645,1685,3
+1968,31-08-2025,Nikhil,Bookshelf,Furniture,Coimbatore,21435,3930,9
+1969,04-07-2025,Vikram,Printer,Electronics,Vijayawada,24204,2745,7
+1970,14-02-2025,Rahul,Study Table,Furniture,Coimbatore,43060,7553,7
+1971,24-03-2025,Suresh,Printer,Electronics,Jaipur,36840,6423,2
+1972,16-09-2025,Suresh,Notebook Pack,Stationery,Kolkata,2282,480,3
+1973,10-05-2025,Manish,Sofa,Furniture,Jaipur,5749,820,2
+1974,09-06-2025,Vikram,Refrigerator,Home Appliances,Hyderabad,28455,3228,1
+1975,11-09-2025,Meena,Smartphone,Electronics,Chennai,19750,4121,4
+1976,14-06-2025,Sneha,Ceiling Fan,Home Appliances,Coimbatore,5018,1227,9
+1977,23-06-2025,Pooja,Microwave,Home Appliances,Coimbatore,39151,6623,7
+1978,09-08-2025,Nikhil,Sofa,Furniture,Hyderabad,29601,7233,9
+1979,06-03-2025,Asha,Monitor,Electronics,Kochi,2315,242,9
+1980,04-12-2025,Rahul,Dining Table,Furniture,Visakhapatnam,17676,4103,7
+1981,10-06-2025,Vikram,Sofa,Furniture,Coimbatore,37768,6223,7
+1982,01-09-2025,Meena,Microwave,Home Appliances,Bengaluru,28651,3313,5
+1983,21-01-2025,Rohit,Ceiling Fan,Home Appliances,Bengaluru,19186,4120,7
+1984,14-09-2025,Arjun,Laptop,Electronics,Visakhapatnam,37846,7217,9
+1985,06-06-2025,Deepak,Washing Machine,Home Appliances,Vijayawada,7998,1277,1
+1986,15-11-2025,Sneha,Refrigerator,Home Appliances,Mumbai,28810,3292,1
+1987,29-12-2025,Amit,Dining Table,Furniture,Bengaluru,24195,5092,7
+1988,12-06-2025,Vikram,Mouse,Electronics,Mumbai,5950,895,9
+1989,21-10-2025,Pooja,Printer,Electronics,Visakhapatnam,63841,9339,4
+1990,20-03-2025,Neha,Study Table,Furniture,Hyderabad,32719,7619,5
+1991,25-07-2025,Amit,Microwave,Home Appliances,Vijayawada,26193,4407,1
+1992,25-08-2025,Rahul,Dining Table,Furniture,Bengaluru,41658,9760,3
+1993,11-05-2025,Anjali,Washing Machine,Home Appliances,Visakhapatnam,9132,918,2
+1994,07-01-2025,Kiran,Keyboard,Electronics,Kolkata,54551,9519,4
+1995,06-02-2025,Varun,Smartphone,Electronics,Chennai,22189,4168,6
+1996,07-06-2025,Suresh,Dining Table,Furniture,Pune,20015,3775,4
+1997,03-11-2025,Nikhil,Study Table,Furniture,Chennai,5676,743,8
+1998,03-12-2025,Amit,Dining Table,Furniture,Hyderabad,21943,3674,5
+1999,11-10-2025,Sneha,Washing Machine,Home Appliances,Delhi,42460,8140,9
+2000,16-02-2025,Vikram,Office Chair,Furniture,Delhi,27565,2820,3
