@@ -88,22 +88,6 @@ The dataset contains **1000 sales records** covering the period from **January 2
 
 ---
 
-## 📸 Dashboard Preview
-
-### Dashboard
-_Add a screenshot here (Dashboard.png)._
-
-### Products
-_Add a screenshot here (Products.png)._
-
-### Customers
-_Add a screenshot here (Customers.png)._
-
-### About
-_Add a screenshot here (About.png)._
-
----
-
 ## 🎥 Dashboard Demo
 
 A short demonstration video is included in this repository, showcasing the interactive features of the dashboard, including slicers, timeline filters, and navigation between pages.
@@ -134,7 +118,6 @@ Sales-Performance-Dashboard/
 ├── Customers.png
 ├── About.png
 ├── README.md
-└── LICENSE (Optional)
 ```
 
 ---
@@ -154,7 +137,7 @@ Sales-Performance-Dashboard/
 
 **Dasari Vinay Kumar**
 
-Aspiring Data Analyst | Excel | SQL | Python | Power BI
+Aspiring Data Analyst | Excel | SQL | Python
 
 ---
 
